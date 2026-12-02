@@ -1,16 +1,39 @@
-## Hi there 👋
+ ## I'm Karthiga Sri G 
 
-<!--
-**karthigasri7/karthigasri7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ B.E. Computer Science and Engineering Student
+ Saveetha Engineering College
+ 
+## About Me
 
-Here are some ideas to get you started:
+Currently learning Python, Data Science, Artificial Intelligence and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Interested in building real-world projects and solving problems through code.
+
+Exploring AI-powered applications and data-driven solutions.
+
+ Passionate about data analysis, visualization, and machine learning.
+
+ Always excited to learn new technologies and improve my skills.
+
+ ## Languages and Tools
+
+Programming: Python, C
+
+Data Science: NumPy, Pandas, Matplotlib, Seaborn
+
+Machine Learning: Scikit-learn
+
+Tools: Git, GitHub, Jupyter Notebook, VS Code
+
+## Current Goals
+
+Strengthen my programming skills.
+
+Build practical projects in AI and Data Science.
+
+Contribute to open-source projects.
+
+Explore innovative technologies.
+
+
+  
